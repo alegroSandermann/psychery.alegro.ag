@@ -1,0 +1,47 @@
+[
+  {
+    "editionId": "werkzeuge",
+    "title": "Die 5 Werkzeuge",
+    "cardsPerSet": 3,
+    "gameCardCount": 15,
+    "printCardCount": 16,
+    "wordFontMm": 5.9,
+    "singleCardDuplexPdf": "/druckdaten/werkzeuge/werkzeuge-einzelkarten-duplex-60x60mm.pdf",
+    "a4SheetDuplexPdf": "/druckdaten/werkzeuge/werkzeuge-sammelbogen-a4-duplex.pdf",
+    "variantCardDuplexPdf": "/druckdaten/werkzeuge/werkzeuge-startkarte-variante-60x60mm.pdf",
+    "singleCardDuplexFreePdf": "/druckdaten/werkzeuge/werkzeuge-einzelkarten-duplex-unsymmetrisch-60x60mm.pdf",
+    "a4SheetDuplexFreePdf": "/druckdaten/werkzeuge/werkzeuge-sammelbogen-a4-duplex-unsymmetrisch.pdf",
+    "variantCardDuplexFreePdf": "/druckdaten/werkzeuge/werkzeuge-startkarte-variante-unsymmetrisch-60x60mm.pdf",
+    "pngZip": "/druckdaten/werkzeuge/werkzeuge-einzelbilder-1200px.zip"
+  },
+  {
+    "editionId": "neuro",
+    "title": "Neuro & Fokus",
+    "cardsPerSet": 3,
+    "gameCardCount": 24,
+    "printCardCount": 24,
+    "wordFontMm": 5.9,
+    "singleCardDuplexPdf": "/druckdaten/neuro/neuro-einzelkarten-duplex-60x60mm.pdf",
+    "a4SheetDuplexPdf": "/druckdaten/neuro/neuro-sammelbogen-a4-duplex.pdf",
+    "variantCardDuplexPdf": "/druckdaten/neuro/neuro-startkarte-variante-60x60mm.pdf",
+    "singleCardDuplexFreePdf": "/druckdaten/neuro/neuro-einzelkarten-duplex-unsymmetrisch-60x60mm.pdf",
+    "a4SheetDuplexFreePdf": "/druckdaten/neuro/neuro-sammelbogen-a4-duplex-unsymmetrisch.pdf",
+    "variantCardDuplexFreePdf": "/druckdaten/neuro/neuro-startkarte-variante-unsymmetrisch-60x60mm.pdf",
+    "pngZip": "/druckdaten/neuro/neuro-einzelbilder-1200px.zip"
+  },
+  {
+    "editionId": "alltag",
+    "title": "Alltags-Praxis",
+    "cardsPerSet": 3,
+    "gameCardCount": 24,
+    "printCardCount": 24,
+    "wordFontMm": 5.9,
+    "singleCardDuplexPdf": "/druckdaten/alltag/alltag-einzelkarten-duplex-60x60mm.pdf",
+    "a4SheetDuplexPdf": "/druckdaten/alltag/alltag-sammelbogen-a4-duplex.pdf",
+    "variantCardDuplexPdf": "/druckdaten/alltag/alltag-startkarte-variante-60x60mm.pdf",
+    "singleCardDuplexFreePdf": "/druckdaten/alltag/alltag-einzelkarten-duplex-unsymmetrisch-60x60mm.pdf",
+    "a4SheetDuplexFreePdf": "/druckdaten/alltag/alltag-sammelbogen-a4-duplex-unsymmetrisch.pdf",
+    "variantCardDuplexFreePdf": "/druckdaten/alltag/alltag-startkarte-variante-unsymmetrisch-60x60mm.pdf",
+    "pngZip": "/druckdaten/alltag/alltag-einzelbilder-1200px.zip"
+  }
+]

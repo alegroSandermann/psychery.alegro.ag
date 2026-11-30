@@ -1,0 +1,27 @@
+{
+  "name": "psychery",
+  "version": "1.0.0",
+  "description": "Psychery – Das Psychologie-Memory zum spielerischen Einstudieren (psychery.alegro.ag)",
+  "license": "MIT",
+  "homepage": "https://psychery.alegro.ag",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alegroSandermann/psychery.alegro.ag.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && bash -c 'if [ ! -f .env.deploy ]; then echo \"Fehlende .env.deploy (siehe .env.deploy.example)\" >&2; exit 1; fi; set -a && source .env.deploy && rsync -avz --delete --exclude=.well-known dist/ \"$DEPLOY_TARGET\"'"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4"
+  }
+}
