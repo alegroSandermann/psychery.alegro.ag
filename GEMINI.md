@@ -21,7 +21,8 @@ Gute psychologische Werkzeuge und Erkenntnisse einmal zu lesen klingt einleuchte
 
 ## Aktuelle Editionen (Themenreihe #1: Neuroplastizität & Negativity Bias)
 
-Single Source of Truth: [`src/data/editions.json`](src/data/editions.json) (erzeugt über [`scripts/build_catalog.py`](scripts/build_catalog.py)).
+- **Inhaltlicher Ursprung:** Die Idee und fachliche Grundlage der ersten Themenreihe basieren auf den Beiträgen von **[Dr. Selina Hehl](https://www.linkedin.com/in/selina-hehl/)** auf LinkedIn.
+- **Single Source of Truth:** [`src/data/editions.json`](src/data/editions.json) (erzeugt über [`scripts/build_catalog.py`](scripts/build_catalog.py)).
 
 1. **Die 5 Werkzeuge** (`werkzeuge`, `cardsPerSet: 3`, **15 Spielkarten = 5 × 3er-Sets** + 1 Varianten-Startkarte = 16 Druckkarten):
    - *60-Sekunden-Gedankenfokus* (`Gedankenwahl` · `Fokusminute` · `Relevanz`)

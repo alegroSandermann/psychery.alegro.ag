@@ -19,6 +19,12 @@ Gute psychologische Werkzeuge einmal zu lesen klingt einleuchtend – im Alltag 
 
 ---
 
+## Inhaltlicher Ursprung & Inspiration
+
+Die inhaltliche Grundlage und den Anstoß für die Idee hinter **Psychery** lieferten die psychologischen Fachbeiträge der Autorin **[Dr. Selina Hehl](https://www.linkedin.com/in/selina-hehl/)** auf LinkedIn – insbesondere ihre praxisnahen Impulse zu Neuroplastizität, gedanklicher Neuausrichtung und dem Überwinden des *Negativity Bias*, auf denen die ersten Karten-Editionen aufbauen.
+
+---
+
 ## Lokale Entwicklung & Build
 
 Voraussetzungen: **Node.js** (ab v20 empfohlen) und `npm`.
