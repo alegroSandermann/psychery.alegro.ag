@@ -228,6 +228,8 @@ button, input, textarea, select {
 
 /* Haptic Card Visual Component (3-card responsive Trio slots) */
 .physical-card-preview {
+  container-type: inline-size;
+  flex: 0 0 auto;
   width: min(205px, 76vw);
   aspect-ratio: 1 / 1;
   background: var(--ivory);
@@ -239,7 +241,7 @@ button, input, textarea, select {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 10%;
+  padding: 0;
   text-align: center;
   user-select: none;
   overflow: hidden;
@@ -264,19 +266,19 @@ button, input, textarea, select {
 .physical-card-preview .card-tri-gems {
   display: flex;
   align-items: center;
-  gap: 6px;
-  margin-bottom: 0.38rem;
+  gap: 3cqw;
+  margin-bottom: 3cqw;
 }
 
 .physical-card-preview .card-tri-gems .line {
-  width: 18px;
+  width: 9cqw;
   height: 1px;
   background: var(--card-gold, #c8963e);
 }
 
 .physical-card-preview .card-tri-gems .gem {
-  width: 7px;
-  height: 7px;
+  width: 3.4cqw;
+  height: 3.4cqw;
   background: var(--card-accent, #1e463b);
   transform: rotate(45deg);
 }
@@ -284,25 +286,27 @@ button, input, textarea, select {
 .physical-card-preview .card-word {
   font-family: 'NotoSerifDisplay', serif;
   font-weight: 700;
-  font-size: clamp(1.12rem, 3.0vw, 1.42rem);
-  line-height: 1.08;
+  font-size: 9.4cqw;
+  line-height: 1.12;
   color: var(--card-ink, #152620);
-  margin-bottom: 0.38rem;
+  margin-bottom: 2.8cqw;
   white-space: nowrap;
 }
 
 .physical-card-preview .card-divider {
-  width: 44px;
+  width: 22cqw;
   height: 1px;
   background: var(--card-gold, #c8963e);
-  margin-bottom: 0.42rem;
+  margin-bottom: 3.2cqw;
 }
 
 .physical-card-preview .card-expl {
   font-family: 'LoraLocal', serif;
-  font-size: 0.77rem;
-  line-height: 1.28;
+  width: 76cqw;
+  font-size: clamp(9.5px, 5.5cqw, 13px);
+  line-height: 1.26;
   color: var(--card-accent, #1e463b);
+  overflow-wrap: break-word;
 }
 
 .physical-card-preview .edition-badge {
@@ -755,6 +759,8 @@ button, input, textarea, select {
 }
 
 .mem-tile {
+  container-type: inline-size;
+  min-width: 0;
   aspect-ratio: 1 / 1;
   perspective: 900px;
   cursor: pointer;
@@ -804,7 +810,7 @@ button, input, textarea, select {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 8%;
+  padding: 8cqw;
   text-align: center;
   border: 2px solid var(--gold);
 }
@@ -823,16 +829,19 @@ button, input, textarea, select {
 .mem-word {
   font-family: 'NotoSerifDisplay', serif;
   font-weight: 700;
-  font-size: clamp(0.8rem, 1.6vw, 1.06rem);
+  font-size: 9.6cqw;
   color: #152620;
-  line-height: 1.12;
-  margin-bottom: 0.25rem;
+  line-height: 1.15;
+  margin-bottom: 3cqw;
+  white-space: nowrap;
 }
 
 .mem-expl {
-  font-size: clamp(0.6rem, 1.05vw, 0.75rem);
-  line-height: 1.24;
+  width: 82cqw;
+  font-size: clamp(8.5px, 5.6cqw, 12px);
+  line-height: 1.22;
   color: #20493c;
+  overflow-wrap: break-word;
 }
 
 /* Science & Neuroplasticity Tab */
@@ -967,6 +976,10 @@ button, input, textarea, select {
   align-items: center;
 }
 
+.edition-visual-row > div {
+  min-width: 0;
+}
+
 .back-art-frame {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -985,17 +998,19 @@ button, input, textarea, select {
 }
 
 .mini-front-sample {
+  container-type: inline-size;
   width: 100%;
   aspect-ratio: 1 / 1;
   background: var(--ivory);
   border-radius: 6px;
-  padding: 10%;
+  padding: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
   position: relative;
+  overflow: hidden;
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
 }
 
@@ -1004,20 +1019,46 @@ button, input, textarea, select {
   position: absolute;
   inset: 6.5%;
   border: 1.5px solid var(--card-accent, #1e463b);
+  pointer-events: none;
+}
+
+.mini-front-sample::after {
+  content: '';
+  position: absolute;
+  inset: 8.2%;
+  border: 1px solid var(--card-gold, #c8963e);
+  pointer-events: none;
 }
 
 .mini-front-sample .mw {
   font-family: 'NotoSerifDisplay', serif;
   font-weight: 700;
-  font-size: clamp(0.92rem, 1.8vw, 1.15rem);
-  color: #152620;
-  margin-bottom: 0.28rem;
+  font-size: 9.2cqw;
+  line-height: 1.12;
+  color: var(--card-ink, #152620);
+  margin-bottom: 2.6cqw;
+  white-space: nowrap;
+}
+
+.mini-front-sample .mini-divider {
+  width: 22cqw;
+  height: 1px;
+  margin-bottom: 2.8cqw;
+  flex-shrink: 0;
 }
 
 .mini-front-sample .me {
-  font-size: 0.68rem;
+  width: 76cqw;
+  font-size: clamp(8.5px, 5.3cqw, 12px);
   color: var(--card-accent, #1e463b);
   line-height: 1.24;
+  overflow-wrap: break-word;
+}
+
+.mini-front-sample .mini-qr-hint {
+  margin-top: 3.4cqw;
+  font-size: clamp(7.5px, 4.4cqw, 10.5px);
+  color: #555;
 }
 
 .download-stack {

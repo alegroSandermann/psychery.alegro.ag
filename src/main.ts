@@ -1657,11 +1657,11 @@ function renderPrintStudioView(): string {
                   </div>
 
                   <div>
-                    <div class="mini-front-sample" style="--card-accent:${ed.accentColor};">
+                    <div class="mini-front-sample" style="--card-accent:${ed.accentColor}; --card-gold:${ed.accentGold}; --card-ink:${ed.cardInk};">
                       <div class="mw">${escapeHtml(sample.word)}</div>
-                      <div style="width:32px; height:1px; background:${ed.accentGold}; margin-bottom:0.32rem;"></div>
+                      <div class="mini-divider" style="background:${ed.accentGold};"></div>
                       <div class="me">${escapeHtml(sample.explanation)}</div>
-                      <div style="margin-top:0.5rem; font-size:0.64rem; color:#555;">+ QR-Code</div>
+                      <div class="mini-qr-hint">+ QR-Code</div>
                     </div>
                     <div style="text-align:center; margin-top:0.45rem; font-size:0.78rem; color:var(--text-muted);">
                       ${ed.cardsPerSet}er-Variante · ${sheetCardCount} Bogen-Karten
